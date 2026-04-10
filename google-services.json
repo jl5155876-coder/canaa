@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "161982126688",
+    "firebase_url": "https://greenmaster-66c20-default-rtdb.firebaseio.com",
+    "project_id": "greenmaster-66c20",
+    "storage_bucket": "greenmaster-66c20.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:161982126688:android:471d8f57e6a5a5e0cbc105",
+        "android_client_info": {
+          "package_name": "com.cannacultivo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPjuOup4JM-C0A2UIy8b2_JMwy_p4jELY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:161982126688:android:a61dc19914b9cf53cbc105",
+        "android_client_info": {
+          "package_name": "com.greenmaster01"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPjuOup4JM-C0A2UIy8b2_JMwy_p4jELY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

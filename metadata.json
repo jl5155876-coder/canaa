@@ -1,0 +1,5 @@
+{
+  "name": "CannaCultivo AI",
+  "description": "Asistente inteligente para el cultivo de cannabis. Base de datos de cepas, seguimiento de cultivo indoor/outdoor, control de luces Viparspectra y recetario orgánico.",
+  "requestFramePermissions": []
+}
